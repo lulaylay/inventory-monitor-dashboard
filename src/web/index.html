@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>库存滚动监测看板</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>库存滚动监测看板</h1>
+      <p id="subtitle">库存异常监控与订单干预</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-page="inventory">库存异常与订单干预</button>
+      <button class="tab" data-page="sales">销量连续下滑关注</button>
+      <button class="tab" data-page="issues">异常清单</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inventory-page" class="page active">
+      <section class="kpi-grid" id="kpi-grid"></section>
+      <section class="toolbar">
+        <label>国家 <select id="country-filter"></select></label>
+        <label>供应商 <select id="supplier-filter"></select></label>
+        <label>风险类型 <select id="risk-filter"></select></label>
+        <label>建议动作 <select id="action-filter"></select></label>
+        <label>SKU <input id="sku-filter" type="search" placeholder="输入 SKU"></label>
+      </section>
+      <section class="table-wrap">
+        <table id="main-table"></table>
+      </section>
+      <section class="drilldown">
+        <h2>采购下钻</h2>
+        <div id="selected-sku">选择主表中的 SKU 查看采购明细</div>
+        <div class="table-wrap compact">
+          <table id="drilldown-table"></table>
+        </div>
+      </section>
+    </section>
+
+    <section id="sales-page" class="page">
+      <section class="empty-state">
+        <h2>暂无连续下滑数据</h2>
+        <p>销量连续下滑关注需要接入至少 4 周历史快照后启用。当前不展示全量 SKU，避免把正常 SKU 混入问题清单。</p>
+      </section>
+    </section>
+
+    <section id="issues-page" class="page">
+      <section class="table-wrap">
+        <table id="issues-table"></table>
+      </section>
+    </section>
+  </main>
+
+  <script src="dashboard-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
