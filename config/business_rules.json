@@ -1,0 +1,28 @@
+{
+  "excluded_sales_countries": ["AU", "UK", "CN"],
+  "excluded_inventory_countries": ["AU", "GB"],
+  "excluded_inventory_types": ["采购"],
+  "overseas_inventory_types": ["海上", "现货"],
+  "foshan_inventory_types": ["佛山库存", "佛山"],
+  "us_country": "US",
+  "base_sales_weights": {
+    "sales_30d": 0.6,
+    "sales_90d_monthly": 0.4
+  },
+  "coverage_months": 4,
+  "risk_month_threshold": 4,
+  "target_missing_source": "2026年12月延续",
+  "recommend_actions": {
+    "cancel_unproduced": "取消未生产订单",
+    "pause_order": "暂停后续下单",
+    "inventory_follow": "库存消化跟进",
+    "observe": "观察"
+  },
+  "risk_types": {
+    "formed": "已形成库存风险",
+    "potential": "潜在超储风险",
+    "no_sales": "无动销库存风险",
+    "observe": "观察"
+  },
+  "golden_skus": ["CR8088EZ56", "SEB8008BL295"]
+}
