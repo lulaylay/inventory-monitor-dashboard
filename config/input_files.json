@@ -1,0 +1,11 @@
+{
+  "snapshot_date": "2026-08-09",
+  "current_month": "202608",
+  "sku_mapping": "C:/Users/Administrator/Desktop/库存滚动监测/平台SKU还原清单.xlsx",
+  "sales": "C:/Users/Administrator/Desktop/库存滚动监测/计划_三方平台销量-chenshufen-2026-08-09.xlsx",
+  "inventory": "C:/Users/Administrator/Desktop/库存滚动监测/SKU库存池_2026-08-09.xlsx",
+  "supplier": "C:/Users/Administrator/Desktop/库存滚动监测/采购单交付统计_2026-08-09.xlsx",
+  "target": "C:/Users/Administrator/Desktop/库存滚动监测/2026年目标销售额.xlsx",
+  "output_dir": "outputs/data",
+  "dashboard_dir": "outputs/dashboard"
+}
