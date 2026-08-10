@@ -1,0 +1,7 @@
+work/
+outputs/data/
+outputs/dashboard/dashboard-data.json
+outputs/dashboard/dashboard-data.js
+*.xlsx
+*.xls
+*.zip
