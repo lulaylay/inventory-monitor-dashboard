@@ -1,0 +1,44 @@
+{
+  "sku_mapping": {
+    "platform_sku": 1,
+    "restored_sku": 2,
+    "data_start_row": 2
+  },
+  "sales": {
+    "platform_sku": 1,
+    "country": 2,
+    "sales_30d": 6,
+    "sales_90d": 7,
+    "data_start_row": 3
+  },
+  "inventory": {
+    "country": 1,
+    "inventory_type": 8,
+    "platform_sku": 9,
+    "stock_inside": 10,
+    "m_pending": 14,
+    "a_pending": 17,
+    "k_pending": 20,
+    "data_start_row": 3
+  },
+  "supplier": {
+    "purchase_order": 1,
+    "platform_sku": 5,
+    "warehouse_sku": 6,
+    "supplier": 8,
+    "created_at": 9,
+    "eta": 11,
+    "purchase_qty": 14,
+    "price_tax_included": 16,
+    "qualified_qty": 19,
+    "unreturned_qty": 25,
+    "supplier_stock": 26,
+    "data_start_row": 2
+  },
+  "target": {
+    "country": 1,
+    "month": 2,
+    "target_amount": 3,
+    "data_start_row": 2
+  }
+}
